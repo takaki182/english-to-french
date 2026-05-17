@@ -6,11 +6,11 @@
 <title>🇺🇸 English → French | 1000 Words</title>
 <style>
   :root {
-    --bg: #f0fdf4; --surface: #ffffff; --surface2: #dcfce7; --border: #bbf7d0;
-    --text: #14532d; --text2: #4b7c5f; --accent: #16a34a; --accent2: #22c55e;
+    --bg: #eff6ff; --surface: #ffffff; --surface2: #dbeafe; --border: #bfdbfe;
+    --text: #1e3a8a; --text2: #4b6bb5; --accent: #2563eb; --accent2: #3b82f6;
     --green: #16a34a; --orange: #ea580c; --red: #dc2626; --blue: #0284c7;
-    --card-front: #ffffff; --card-back: #f0fdf4;
-    --shadow: 0 8px 32px rgba(22,163,74,0.12); --radius: 16px; --radius-sm: 10px;
+    --card-front: #ffffff; --card-back: #eff6ff;
+    --shadow: 0 8px 32px rgba(37,99,235,0.12); --radius: 16px; --radius-sm: 10px;
   }
   * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
   body { background: var(--bg); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; min-height: 100vh; }
@@ -20,10 +20,10 @@
 
   /* HOME */
   #home { padding: 0 0 40px; }
-  .home-header { padding: 32px 20px 24px; background: linear-gradient(135deg, #16a34a 0%, #22c55e 100%); border-bottom: 1px solid var(--border); }
+  .home-header { padding: 32px 20px 24px; background: linear-gradient(135deg, #1d4ed8 0%, #3b82f6 100%); border-bottom: 1px solid var(--border); }
   .home-header h1 { font-size: 26px; font-weight: 700; letter-spacing: -0.5px; color: #ffffff; }
   .home-header h1 span { color: #d1fae5; }
-  .home-header p { color: #bbf7d0; margin-top: 6px; font-size: 14px; }
+  .home-header p { color: #bfdbfe; margin-top: 6px; font-size: 14px; }
   .section-title { padding: 20px 20px 10px; font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; color: var(--text2); }
   .mode-toggle { display: flex; margin: 0 20px 8px; background: var(--surface); border-radius: var(--radius-sm); padding: 4px; gap: 4px; }
   .mode-btn { flex: 1; padding: 10px; border: none; border-radius: 8px; font-size: 13px; font-weight: 600; cursor: pointer; transition: all 0.2s; color: var(--text2); background: transparent; }
@@ -35,7 +35,7 @@
   .stat-chip.new-s .num { color: #0284c7; }
   .stat-chip.due-s .num { color: var(--orange); }
   .stat-chip.done-s .num { color: var(--green); }
-  .study-all-btn { display: block; margin: 0 20px 4px; background: linear-gradient(135deg, var(--accent), var(--accent2)); color: white; border: none; border-radius: var(--radius); padding: 16px; font-size: 15px; font-weight: 700; cursor: pointer; width: calc(100% - 40px); transition: opacity 0.2s; }
+  .study-all-btn { display: block; margin: 0 20px 4px; background: linear-gradient(135deg, #1d4ed8, #3b82f6); color: white; border: none; border-radius: var(--radius); padding: 16px; font-size: 15px; font-weight: 700; cursor: pointer; width: calc(100% - 40px); transition: opacity 0.2s; }
   .study-all-btn:active { opacity: 0.85; }
   .cat-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; padding: 0 20px; }
   .cat-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 16px; cursor: pointer; transition: all 0.15s; }
@@ -71,23 +71,23 @@
   .card-inner { position: relative; transform-style: preserve-3d; transition: transform 0.45s cubic-bezier(0.4,0,0.2,1); min-height: 340px; }
   .card-inner.flipped { transform: rotateY(180deg); }
   .card-face { position: absolute; top: 0; left: 0; right: 0; backface-visibility: hidden; -webkit-backface-visibility: hidden; background: var(--card-front); border: 1px solid var(--border); border-radius: 20px; padding: 28px 24px; display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 340px; cursor: pointer; box-shadow: var(--shadow); }
-  .card-face.back { background: var(--card-back); transform: rotateY(180deg); border-color: #86efac; cursor: default; }
+  .card-face.back { background: var(--card-back); transform: rotateY(180deg); border-color: #93c5fd; cursor: default; }
   .card-tag { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; color: var(--text2); margin-bottom: 16px; }
   .card-word { font-size: 32px; font-weight: 800; text-align: center; letter-spacing: -0.5px; line-height: 1.1; }
-  .french-word { color: #15803d; }
+  .french-word { color: #1d4ed8; }
   .english-word { color: #b45309; }
   .card-tap-hint { font-size: 13px; color: var(--text2); margin-top: 20px; }
   .card-num { position: absolute; top: 14px; right: 16px; font-size: 11px; color: var(--text2); font-weight: 600; }
-  .pronounce-btn { background: rgba(22,163,74,0.1); border: 1px solid rgba(22,163,74,0.3); color: #15803d; border-radius: 30px; padding: 8px 18px; font-size: 13px; font-weight: 600; cursor: pointer; display: flex; align-items: center; gap: 7px; transition: all 0.15s; margin-top: 20px; }
+  .pronounce-btn { background: rgba(37,99,235,0.1); border: 1px solid rgba(37,99,235,0.3); color: #1d4ed8; border-radius: 30px; padding: 8px 18px; font-size: 13px; font-weight: 600; cursor: pointer; display: flex; align-items: center; gap: 7px; transition: all 0.15s; margin-top: 20px; }
   .ex-pronounce-btn { padding: 5px 13px; font-size: 11px; margin-top: 6px; align-self: center; }
   #pbtn-front { padding: 36px 80px; font-size: 34px; gap: 16px; margin-top: 32px; border-radius: 60px; border-width: 2px; width: 90%; justify-content: center; }
-  .pronounce-btn:active { background: rgba(22,163,74,0.2); transform: scale(0.96); }
-  .pronounce-btn.speaking { background: rgba(22,163,74,0.15); animation: pulse 0.8s ease-in-out infinite; }
+  .pronounce-btn:active { background: rgba(37,99,235,0.2); transform: scale(0.96); }
+  .pronounce-btn.speaking { background: rgba(37,99,235,0.15); animation: pulse 0.8s ease-in-out infinite; }
   @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:0.6} }
   .card-translation { font-size: 26px; font-weight: 700; color: var(--green); text-align: center; margin-bottom: 12px; }
-  .card-divider { width: 40px; height: 2px; background: #bbf7d0; border-radius: 1px; margin: 4px auto 14px; }
+  .card-divider { width: 40px; height: 2px; background: #bfdbfe; border-radius: 1px; margin: 4px auto 14px; }
   .card-example { font-size: 14px; line-height: 1.55; text-align: center; }
-  .ex-fr { color: #166534; font-style: italic; margin-bottom: 4px; }
+  .ex-fr { color: #1e40af; font-style: italic; margin-bottom: 4px; }
   .ex-en { color: var(--text2); font-size: 13px; }
 
   .flip-hint { text-align: center; padding: 4px 0 10px; font-size: 13px; color: var(--text2); }
@@ -463,8 +463,8 @@ function pronounce(e, side) {
   window.speechSynthesis.cancel();
   var text, lang;
   if (side === 'front') {
-    text = frontWord;
-    lang = frontLang === 'fr' ? 'fr-FR' : 'en-US';
+    text = backFrench;
+    lang = 'fr-FR';
   } else if (side === 'ex-fr') {
     text = exFrText;
     lang = 'fr-FR';
